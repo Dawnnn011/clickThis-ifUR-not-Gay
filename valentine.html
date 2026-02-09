@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Important Question 👀</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <div class="card">
+    <h1>🚨 Emergency 🚨</h1>
+    <p>Will you be my Valentine? 💖</p>
+
+    <div class="buttons">
+      <a href="are u sure.html" class="btn yes">YES 🥰</a>
+      <button class="btn no" id="noBtn">No 😼</button>
+
+  
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById("noBtn");
+    btn.addEventListener("click", () => {
+      const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+      const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+      btn.style.position = "fixed";
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+    });
+  </script>
+</body>
+</html> 
